@@ -1,3 +1,23 @@
+## New papers — 2026-11-16
+
+### Beyond the internal–external dichotomy: a contextualized orientation-based framework of motivations for LGBTQ information behavior in queer online communities (2026)
+**Authors:** Shen-Gang Wang, Jia Tina Du
+**Link:** [https://doi.org/10.1108/jd-06-2026-0392](https://doi.org/10.1108/jd-06-2026-0392)
+**Published:** 2026-11-12
+**Abstract:** 
+ 
+ This study examines the motivations driving LGBTQ university students to seek and share information in queer online communities on social media. It aims not only to identify and compare motivations across information seeking and sharing contexts but also to capture the individual, relational and...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Who decides? Decision-making risks and human control in AI-enabled military command (2026)
+**Authors:** Christos Papaioannou
+**Link:** [https://doi.org/10.1007/s43681-026-01519-z](https://doi.org/10.1007/s43681-026-01519-z)
+**Published:** 2026-11-09
+**Abstract:** Abstract not available.
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-11-09
 
 ### Emergent Control of Ant Learning Walks in a Mobile Robot (2026)
