@@ -1,3 +1,95 @@
+## New papers — 2026-11-23
+
+### Transformation of accounting for financial results of agricultural enterprises using mobile information systems (2026)
+**Authors:** N. Pravdiuk, Любов Коваль
+**Link:** [https://doi.org/10.66556/2663-0117.52.pravdiuk-n](https://doi.org/10.66556/2663-0117.52.pravdiuk-n)
+**Published:** 2026-10-30
+**Abstract:** The article aims to substantiate theoretical and methodological provisions and develop comprehensive practical recommendations for the digital transformation of financial results accounting in agricultural enterprises based on the integrated implementation of mobile information systems, optimization...
+**Tags:** #to-read #research-inbox
+
+---
+
+### MOBILE INFORMATION SYSTEM FOR MONITORING USER PURCHASES, INCOME AND EXPENDITURES (2026)
+**Authors:** V. Reinska, B. Krulikovskyi
+**Link:** [https://doi.org/10.31713/mcit.2026.031](https://doi.org/10.31713/mcit.2026.031)
+**Published:** 2026-11-11
+**Abstract:** Introduction. The problem of rational personal budget management is becoming increasingly relevant under conditions of economic instability, rising prices, and an increasing number of daily expenditures. Most people face difficulties in promptly monitoring their own income and expenditures, which le...
+**Tags:** #to-read #research-inbox
+
+---
+
+### The Evolution of Web Design Principles: from Static Pages to Interactive Interfaces (2026)
+**Authors:** Ju. Zelenova, D. Lebedev, D. Samodurov
+**Link:** [https://doi.org/10.33619/2414-2948/132/21](https://doi.org/10.33619/2414-2948/132/21)
+**Published:** 2026-11-15
+**Abstract:** Examines the historical development of web design principles, tracing the evolution from early static HTML pages to contemporary interactive user interfaces. The study aims to identify patterns across key stages of web design evolution and to determine how approaches to digital product design have s...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Decision pathways in mobile-app shopping: a Throughput Model study of online consumers (2026)
+**Authors:** W. Rodgers, Tam V. Nguyen, Van Bao Pham et al.
+**Link:** [https://doi.org/10.1108/jcm-12-2025-8656](https://doi.org/10.1108/jcm-12-2025-8656)
+**Published:** 2026-11-10
+**Abstract:** 
+ 
+ Mobile shopping environments increasingly rely on artificial intelligence (AI) to personalise recommendations, curate product information and support purchase decisions. Yet, existing consumer decision-making models maintain a linear, stage-based logic that fails to capture how AI-enabled interf...
+**Tags:** #to-read #research-inbox
+
+---
+
+### AI-Enabled Personalization and Adaptive User Interface Design in Mobile Banking Applications: Opportunities for Saudi Financial Technology (2026)
+**Authors:** Ashique Ibrahim Ukkadan
+**Link:** [https://doi.org/10.64388/ire1724848](https://doi.org/10.64388/ire1724848)
+**Published:** 2026-11-05
+**Abstract:** AI is increasingly the driver of which financial information mobile banking users see, with recommenda‐ tions and adaptive interfaces representing conceptually separate interventions. This is an integrative review of their interplay, benefits and risks in the Saudi financial technology context. The ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Impact of Mobile Application-Based Intervention on Communication Skills of Visually Impaired Students in Ondo State, Nigeria (2026)
+**Authors:** E. S. Idemudia, A. Israel
+**Link:** [https://doi.org/10.70963/soc.v3i1.1031](https://doi.org/10.70963/soc.v3i1.1031)
+**Published:** 2026-11-11
+**Abstract:** Students with visual impairment frequently encounter barriers when classroom communication depends on printed text, visual interfaces, and inaccessible digital resources. This study examined the use of mobile application-based intervention to support the communication skills of students with visual ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### User-Centered UX/UI Design of a Mobile Flight Search Application (2026)
+**Authors:** S. Đurđević, Gala Golubović, Dragana Žilić
+**Link:** [https://doi.org/10.24867/grid-2026-p61](https://doi.org/10.24867/grid-2026-p61)
+**Published:** 2026-11-01
+**Abstract:** The growing adoption of mobile applications has transformed access to travel-related services, increasing the demand for intuitive and clearly structured digital products. This paper presents a user-centered UX/UI design process for a mobile flight search application prototype. The research combined...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Perancangan Antarmuka (UI/UX) Aplikasi Presensi Mobile Berbasis QR Code Menggunakan Metode Design Thinking (2026)
+**Authors:** Dwi Shintiya Lubis, A. Rambe, Baginda Harahap
+**Link:** [https://doi.org/10.30606/rjti.v5i3.5033](https://doi.org/10.30606/rjti.v5i3.5033)
+**Published:** 2026-11-14
+**Abstract:** This study was motivated by the use of a Quick Response Code (QR Code)-based attendance system during PKKMB at Universitas Battuta, which was previously operated through Command Prompt (CMD) with a text-based interface. Although the system accelerated participant re-registration, limitations in inte...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Translating words or seeking knowledge? Prompting as an emergent multilingual information behavior (2026)
+**Authors:** Abderrahmane Kalem, Farida Kherissi
+**Link:** [https://doi.org/10.1177/01655515261497970](https://doi.org/10.1177/01655515261497970)
+**Published:** 2026-11-01
+**Abstract:** Large language model–based translation systems are reshaping multilingual information access as interactive, prompt-driven interfaces that restructure the cognitive, social, and institutional conditions of cross-language information seeking. This theory-building review argues this shift constitutes ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Sports Nutrition Knowledge, Information-Seeking Practices, and Supplement Use Among Croatian Gym Users: A Cross-Sectional Study (2026)
+**Authors:** Antonio Kovač, Roko Šantić, Lovre Martinović et al.
+**Link:** [https://doi.org/10.3390/sports14110505](https://doi.org/10.3390/sports14110505)
+**Published:** 2026-11-09
+**Abstract:** This cross-sectional study examined the correspondence between objective and self-rated sports nutrition knowledge and its associations with information practices and supplement use. Seven hundred adult gym users residing in Croatia completed an online survey including a study-specific 14-item knowl...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-11-16
 
 ### Beyond the internal–external dichotomy: a contextualized orientation-based framework of motivations for LGBTQ information behavior in queer online communities (2026)
