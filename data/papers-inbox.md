@@ -1,3 +1,13 @@
+## New papers — 2026-11-30
+
+### Longitudinal associations among curiosity, Human–AI trust, and functional dependence in generative AI use (2026)
+**Authors:** Pei-Sen Xia, Sen-Rong Liao, Geng Li et al.
+**Link:** [https://doi.org/10.3389/fpsyg.2026.2012567](https://doi.org/10.3389/fpsyg.2026.2012567)
+**Published:** 2026-11-24
+**Abstract:** 
+ As Generative Artificial Intelligence (GenAI) becomes increasingly integrated into university students’ information seeking and problem solving, individuals’ curiosity, trust in GenAI, and functional dependence on it may interact over the course of continued use. However, the longitudinal relation...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-11-23
 
 ### Transformation of accounting for financial results of agricultural enterprises using mobile information systems (2026)
