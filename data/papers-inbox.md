@@ -1,3 +1,95 @@
+## New papers — 2026-12-07
+
+### Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher (2026)
+**Authors:** Hyunsu Go, Sumin Lee, Eunsu Go et al.
+**Link:** [https://www.semanticscholar.org/paper/a9778449feb7514339463a45b8852210e767cf66](https://www.semanticscholar.org/paper/a9778449feb7514339463a45b8852210e767cf66)
+**Published:** 2026-12-01
+**Abstract:** Reading interfaces could adapt to whether users read for comprehension or seek specific information. Recent work combines fixation-level gaze with contextual text, requiring fixation-to-word alignment and a language encoder at inference. We instead use a word-aligned teacher only during training to ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Mapping emergent information seeking strategies for data discovery in scientific publications (2026)
+**Authors:** Gretchen R. Stahlman, A. Varga
+**Link:** [https://doi.org/10.1108/jd-02-2026-0097](https://doi.org/10.1108/jd-02-2026-0097)
+**Published:** 2026-11-26
+**Abstract:** 
+ 
+ This study investigates how expert researchers identify underlying data while reading journal articles and conceptualizes these processes as emergent information seeking strategies shaped by structural influences and interaction with the information environment.
+ 
+ 
+ 
+ Protocol analysis was cond...
+**Tags:** #to-read #research-inbox
+
+---
+
+### The KAP Gap in Maternal Health: The Disconnect between Awareness and Behavior among Women in Karachi, Pakistan (2026)
+**Authors:** Mumtaz Ahmed, F. M. Burfat, F. Khan et al.
+**Link:** [https://doi.org/10.67785/pjpp.10.462](https://doi.org/10.67785/pjpp.10.462)
+**Published:** 2026-11-19
+**Abstract:** This study aimed to examine maternal health knowledge among rural, urban, and rural-migrant women in Karachi, Pakistan, identify the determinants of maternal health knowledge, and assess whether knowledge translated into appropriate health-seeking behaviours within the framework of the Knowledge–Att...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Detecting reading-induced confusion using EEG and eye tracking (2026)
+**Authors:** Hao-Jun Zhuang, Dunya Baradari, Nataliya Kos'myna et al.
+**Link:** [https://doi.org/10.3389/fnins.2026.2029849](https://doi.org/10.3389/fnins.2026.2029849)
+**Published:** 2026-11-30
+**Abstract:** Humans regularly engage with an overwhelming amount of information via text, whether reading articles, browsing social media, or interacting with chatbots. Confusion naturally arises when new information conflicts with or exceeds a reader's comprehension or prior knowledge, posing a challenge for le...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Smokeless tobacco users' product switching from khaini to filter khaini: Cessation insights and site-specific oral lesions (2026)
+**Authors:** D. Aruna
+**Link:** [https://doi.org/10.6026/973206300228059](https://doi.org/10.6026/973206300228059)
+**Published:** 2026-11-30
+**Abstract:** Smokeless tobacco use is associated with oral diseases, including localized gingival recession at the tobacco placement site. SLT marketing, product knowledge and perceived safety/harm strongly influence user behavior regarding product initiation/substitution and nicotine seeking. Outcome expectanci...
+**Tags:** #to-read #research-inbox
+
+---
+
+### One Byte, One Token: Byteifying a 27B Hybrid-Attention LLM with Self-Generated Data (2026)
+**Authors:** Li-Wei Zhang, Zhi-Ming Tong, Mo-Chen Guan et al.
+**Link:** [https://www.semanticscholar.org/paper/b829fea7f879d41f17e3c5eb940f4068c4bdee2e](https://www.semanticscholar.org/paper/b829fea7f879d41f17e3c5eb940f4068c4bdee2e)
+**Published:** 2026-11-10
+**Abstract:** Byte-level BPE fragments Chinese text (for Qwen3.8 on Chinese Wikipedia, 3.84 bytes per token on average; 64% of tokens are single characters) and hides spelling from the model. We ask whether an already-trained 27B subword model can be converted directly into a pure byte-level model (one byte, one ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Behavioral drivers of regime switch in the sharing economy: an empirical analysis of post-adoption consumer behavior (2026)
+**Authors:** Cecilia Grieco, L. Michelini, A. Maruotti
+**Link:** [https://doi.org/10.1108/mrr-02-2026-0200](https://doi.org/10.1108/mrr-02-2026-0200)
+**Published:** 2026-11-12
+**Abstract:** 
+ 
+ The emergence of the sharing economy (SE) has challenged traditional consumption patterns, raising concerns about a potential regime switch, whereby SE adoption may become a permanent alternative to traditional consumption for specific products and services. Given the strategic relevance of this...
+**Tags:** #to-read #research-inbox
+
+---
+
+### The Specter's Hold: When Midlife Crisis Begins Early for Black Boys and Adolescents. (2026)
+**Authors:** M. Mason
+**Link:** [https://doi.org/10.1177/00030651261500916](https://doi.org/10.1177/00030651261500916)
+**Published:** 2026-11-29
+**Abstract:** Structural violence, premature loss, and cultural knowledge accelerate the Black boy's confrontation with mortality, collapsing into childhood a reckoning Jaques placed at midlife in his classic paper, "Death and the Mid-Life Crisis." This analysis reconfigures Jaques's concept of the midlife crisis...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Prevalence and Associated Factors of Never Testing for Human Immunodeficiency Virus among Men Who Have Sex with Men Using Internationally Popular Same-sex Male Dating Apps (2026)
+**Authors:** Kyi Oo Ye, W. Siew
+**Link:** [https://doi.org/10.4103/jgid.jgid-d-25-00055](https://doi.org/10.4103/jgid.jgid-d-25-00055)
+**Published:** 2026-11-19
+**Abstract:** 
+ 
+ 
+ Men who have sex with men (MSM) who use dating apps may be at increased risk of human immunodeficiency virus (HIV) transmission, as the growing popularity of these platforms in certain countries has changed how MSM discreetly seek casual sexual partners. Patterns of HIV testing behavior among ...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-11-30
 
 ### Longitudinal associations among curiosity, Human–AI trust, and functional dependence in generative AI use (2026)
