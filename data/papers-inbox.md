@@ -1,3 +1,21 @@
+## New papers — 2026-12-15
+
+### The Influence of AI Hallucination Phenomenon on Information Seeking Process of Library and Information Science Students at Muhammadiyah University of Sinjai (2026)
+**Authors:** F. Aryadi, Muhammad Farhan Rofii, Harianto Harianto
+**Link:** [https://doi.org/10.14710/lenpust.v12i2.84016](https://doi.org/10.14710/lenpust.v12i2.84016)
+**Published:** 2026-11-30
+**Abstract:** Background: Recent research on Generative Artificial Intelligence in higher education highlights its massive adoption for research optimization, but often overlooks the cognitive dimension of students navigating algorithmic hallucinations and fabricated references (ghost citations).Objective: This s...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction (2026)
+**Authors:** Jian-Ning Chen, H. Hamada
+**Link:** [https://www.semanticscholar.org/paper/638516312be6dcac4b09d6adcc4b70dbccd0ec40](https://www.semanticscholar.org/paper/638516312be6dcac4b09d6adcc4b70dbccd0ec40)
+**Published:** 2026-12-11
+**Abstract:** Being curious and actively exploring for information is often a foundation of effective learning and adaptive decision-making. Animals and humans can seek information to resolve epistemic uncertainty arising from a lack of knowledge. However, large language models (LLMs) often exhibit unsatisfactory...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-12-07
 
 ### Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher (2026)
