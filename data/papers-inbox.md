@@ -1,3 +1,70 @@
+## New papers — 2026-12-21
+
+### A study on the perception of multimodal learner psychological states and integrated learning in AI-driven smart education (2026)
+**Authors:** Han-Wei Jiang, Sh. Akimbekova, Jin-Da Li et al.
+**Link:** [https://doi.org/10.3389/feduc.2026.2016144](https://doi.org/10.3389/feduc.2026.2016144)
+**Published:** 2026-12-17
+**Abstract:** 
+ 
+ Recognizing epistemic emotions during collaborative learning requires integrating cues that may be expressed through language, voice, and observable behavior. This study aims to evaluate an utterance-level multimodal fusion framework for epistemic emotion recognition in face-to-face collaborativ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### MODALITY STRATEGIES IN SUNSCREEN ADVERTISING: A SARA MILLS CRITICAL DISCOURSE ANALYSIS (2026)
+**Authors:** Nirbita Alandjaya Putra Syahdana, Mursia Ekawati, H. Wahyono
+**Link:** [https://doi.org/10.30743/ll.v10i2.14461](https://doi.org/10.30743/ll.v10i2.14461)
+**Published:** 2026-12-10
+**Abstract:** This study examines modality strategies in sunscreen advertisements through Sara Mills's framework of Critical Discourse Analysis (CDA). Advertising language does not merely convey information; it constructs needs, shapes perceptions, and steers consumer behavior toward advertised products. The stud...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Why Ask AI? Reconstructing Patterns of Religious Knowledge-Seeking in the Age of Artificial Intelligence (2026)
+**Authors:** Mochammad Adi Saputra, Moh. Faiqul Himam, Luluk Fikri Zuhriyah
+**Link:** [https://doi.org/10.54150/syiar.v6i2.1347](https://doi.org/10.54150/syiar.v6i2.1347)
+**Published:** 2026-12-09
+**Abstract:** The development of generative artificial intelligence has transformed religious knowledge-seeking into dialogic interactions, raising concerns regarding information credibility and religious legitimacy. This study aims to analyze religious knowledge-seeking patterns through artificial intelligence a...
+**Tags:** #to-read #research-inbox
+
+---
+
+### What Does the Reading in Reading Assessment Look Like? Distinguishing Second-language Reading Tasks Using Eye-tracking (2026)
+**Authors:** Rurik Tywoniw
+**Link:** [https://doi.org/10.58304/ijts.261128](https://doi.org/10.58304/ijts.261128)
+**Published:** 2026-12-09
+**Abstract:** Despite the ubiquity of reading comprehension tasks in English language proficiency tests, the constructs underlying successful reading comprehension in academic English as a second language are still not completely understood. Part of the reason for this gap in the current state of knowledge comes ...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Information sharing in knowledge-oriented livestreaming: cognitive, interactive and privacy mechanisms in legal counseling contexts (2026)
+**Authors:** Jian-Hua Wu, Nan Jiang, Jesrina Ann Xavier
+**Link:** [https://doi.org/10.1108/oir-10-2025-0775](https://doi.org/10.1108/oir-10-2025-0775)
+**Published:** 2026-12-15
+**Abstract:** 
+ 
+ This study investigates why and how viewers of matrimonial legal counseling livestreams (MLCLS) decide to share information in legally sensitive contexts. Prior livestreaming research is largely situated in entertainment or commercial domains, and conventional theoretical framings of information...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Internal medicine resident use of medical resources for patient care: patterns, time, and alignment with ACGME practice-based learning and improvement milestones (2026)
+**Authors:** Jeannette Ilyev, Tesla Neumann, Timothy Dowling et al.
+**Link:** [https://doi.org/10.1515/jom-2025-0138](https://doi.org/10.1515/jom-2025-0138)
+**Published:** 2026-12-18
+**Abstract:** Abstract Context The Institute of Medicine has urged residency programs to minimize noneducational activities and prioritize patient care. However, the sources of medical information and communication are rapidly changing. Little is known about where residents access outside resources for patient ca...
+**Tags:** #to-read #research-inbox
+
+---
+
+### Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration (2026)
+**Authors:** Yan Wang, Yangheran Piao, P. Patras et al.
+**Link:** [https://www.semanticscholar.org/paper/e522daaf640e2abed6a0d3676652b6ee75c531ff](https://www.semanticscholar.org/paper/e522daaf640e2abed6a0d3676652b6ee75c531ff)
+**Published:** 2026-12-05
+**Abstract:** Tool-using LLM agents increasingly serve as personal assistants, handling user tasks with third-party services while processing sensitive user data. We identify a previously overlooked vulnerability in the output channel of these agents: their privacy behavior depends critically on whether they resp...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-12-15
 
 ### The Influence of AI Hallucination Phenomenon on Information Seeking Process of Library and Information Science Students at Muhammadiyah University of Sinjai (2026)
