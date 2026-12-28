@@ -1,3 +1,14 @@
+## New papers — 2026-12-28
+
+### A qualitative grounded theory study on value co-creation behaviors in online health communities (2026)
+**Authors:** Yu-Xin Peng
+**Link:** [https://doi.org/10.3389/fdgth.2026.1934987](https://doi.org/10.3389/fdgth.2026.1934987)
+**Published:** 2026-12-24
+**Abstract:** 
+ 
+ Online health communities (OHCs) enable value co-creation across physician–patient, physician–physician, and patient–patient interactions beyond traditional care settings. In this article, value co-creation behavior refers to the interactive and collaborative behavior through which patients, phy...
+**Tags:** #to-read #research-inbox
+
 ## New papers — 2026-12-21
 
 ### A study on the perception of multimodal learner psychological states and integrated learning in AI-driven smart education (2026)
